@@ -2,3 +2,4 @@
 
 - 2026-03-16: update license headers
 - 2026-03-19: add CI workflow
+- 2026-03-19: improve error handling in deploy script
