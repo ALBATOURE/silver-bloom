@@ -4,3 +4,4 @@
 - 2026-03-19: add CI workflow
 - 2026-03-19: improve error handling in deploy script
 - 2026-03-19: update contract compiler
+- 2026-03-29: update README with setup instructions
