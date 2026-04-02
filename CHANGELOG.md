@@ -8,3 +8,4 @@
 - 2026-03-30: add collection config
 - 2026-03-30: fix royalty calculation
 - 2026-03-31: add .env.example
+- 2026-04-02: tweak gas limits in config
