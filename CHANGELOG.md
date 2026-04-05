@@ -11,3 +11,4 @@
 - 2026-04-02: tweak gas limits in config
 - 2026-04-02: refactor contract for gas efficiency
 - 2026-04-02: add whitelist merkle verification
+- 2026-04-05: add initial project scaffold
